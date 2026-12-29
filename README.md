@@ -1,12 +1,14 @@
-# SeeFile downloads
+# SeeVault downloads
 
-The files that SeeFile for Mac downloads: its versions and its optional search models. Get the app at [seefile.seekerscentral.com](https://seefile.seekerscentral.com).
+The files that SeeVault downloads: its versions for Mac and Windows and its optional search models. Get the app at [seevault.seekerscentral.com](https://seevault.seekerscentral.com).
 
-SeeFile's source code isn't here.
+SeeVault's source code isn't here.
+
+SeeVault was called SeeFile until version 1.3 on Mac and 1.3.1 on Windows. From version 1.4 on, each file is here under both names. The two are the same file: `SeeVault-…` is the one to download, and `SeeFile-…` is there because older copies look for that name when they update.
 
 ## Search models
 
-Both run on the Mac. SeeFile installs them itself, under Settings, Content Search, and checks every file.
+Both run on the Mac. SeeVault installs them itself, under Settings, Content Search, and checks every file.
 
 | Release | Model | Licence |
 |---|---|---|
